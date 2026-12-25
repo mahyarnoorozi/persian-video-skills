@@ -3,6 +3,7 @@ node_modules/
 dist/
 output/
 qa/
+brief.json
 *.log
 .env
 .env.*

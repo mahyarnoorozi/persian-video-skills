@@ -1,5 +1,6 @@
 import {compare} from '../scripts/compare.mjs';
 import {ready} from '../scripts/system.mjs';
+import {checkBrief} from '../scripts/brief.mjs';
 // Run from a production project root, after copying video-qa/ beside package.json.
 import {existsSync,realpathSync,readFileSync,writeFileSync,readdirSync,statSync,mkdirSync,rmSync,createReadStream,appendFileSync} from 'node:fs';
 import {createHash, randomUUID} from 'node:crypto';
@@ -36,11 +37,18 @@ function probe(p) {
 }
 async function inputs() {
   const plan=read('qa/plan.json');
+  const brief=read('qa/brief.json');
+  must(['motion','opening','detail','result','hormuz'].includes(brief.template),'Unknown template in brief');
+  must(brief.template!=='hormuz'||brief.mode==='demo','The Hormuz reference is fixed');
+  checkBrief(brief,plan,read(`templates/${brief.template}.json`));
   const audio=plan.voice!=='none';
   const state=prepare(plan,audio?read('qa/timings.json'):[]);
   const paths=['dist','index.html','video-qa','qa/plan.json','qa/record.md','package.json','scripts','animations','components','style.json','references','templates',
     ...['src','public','package-lock.json','pnpm-lock.yaml','yarn.lock','vite.config.js','vite.config.ts','vite.config.mjs'].filter(existsSync),...(plan.inputs??[])];
-  must(readFileSync('qa/record.md','utf8').trim().length>40,'Missing production decisions, sources and evidence');
+  paths.push('qa/brief.json');
+  const record=readFileSync('qa/record.md','utf8').trim();
+  must(record.length>40,'Missing production decisions, sources and evidence');
+  if(brief.mode==='project')must(record!==readFileSync('references/example-notes.md','utf8').trim(),'Replace sample notes in qa/record.md with the actual brief, sources and decisions');
   if (audio) {
     must(note(plan.alignmentSource)&&typeof plan.narration==='string','Missing timing source / final narration file');
     const vo=probe(plan.narration), duration=Number(vo.format.duration);
@@ -158,6 +166,7 @@ async function final(file) {
   const [num,den]=video.avg_frame_rate.split('/').map(Number);
   must(Math.abs(num/den-plan.fps)<.001&&Math.abs(Number(out.format.duration)-plan.frames/plan.fps)<=1/plan.fps,'Encoded duration or fps mismatch');
   if(plan.voice!=='none'||plan.mix) must(audio?.codec_name==='aac','Missing AAC narration');
+  else must(!audio,'Unexpected audio in silent video');
   if(audio) {
     const log=run('ffmpeg',['-hide_banner','-nostats','-i',file,'-vn','-af','ebur128=peak=true:framelog=verbose','-f','null','-']).stderr;
     const summary=log.slice(log.lastIndexOf('Summary:'));
