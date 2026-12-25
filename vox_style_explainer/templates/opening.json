@@ -1,0 +1,37 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "geography",
+      "template": "geography",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "geography-title",
+      "role": "title",
+      "text": "تنگهٔ هرمز",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "geography-caption",
+      "role": "caption",
+      "text": "مسیر میان ایران و عمان",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "horizon": {
+    "file": "benchmarks/horizon.png",
+    "sha256": "0ce20550d1b328273b161c117c2bfa4b1d2f3ae838e734ed3bb1b826eb66c3fd",
+    "status": "technical-baseline"
+  },
+  "crossing": {
+    "file": "benchmarks/crossing.png",
+    "sha256": "ff99c6a8d476a5afa0464eb842ca6156b5278b525dfd4e3b78e22d97dffcddbd",
+    "status": "technical-baseline"
+  },
+  "arrival": {
+    "file": "benchmarks/arrival.png",
+    "sha256": "a3a6c0cd82534a79f963b5d4a121c2b8be419f97f6e1e1182da7bbdc91c0d91c",
+    "status": "technical-baseline"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "compare",
+      "template": "compare",
+      "params": {
+        "values": [
+          2,
+          5,
+          3
+        ],
+        "active": 1
+      },
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "compare-title",
+      "role": "title",
+      "text": "کدام گزینه پیش افتاد؟",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "compare-caption",
+      "role": "caption",
+      "text": "گزینهٔ وسط پنج رأی دارد.",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

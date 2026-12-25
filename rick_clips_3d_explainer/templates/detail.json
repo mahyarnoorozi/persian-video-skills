@@ -1,0 +1,37 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "alarm",
+      "template": "alarm",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "alarm-title",
+      "role": "title",
+      "text": "صدای دوم",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "alarm-caption",
+      "role": "caption",
+      "text": "این بار صدا از داخل جعبه آمد.",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

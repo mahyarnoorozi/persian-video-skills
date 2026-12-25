@@ -1,0 +1,14 @@
+{
+  "bg": "#fffefa",
+  "fg": "#141519",
+  "accent": "#ffcb26",
+  "rule": true,
+  "sub": "#141519",
+  "grain": 3,
+  "id": "paint_explainer",
+  "modes": [
+    "setup",
+    "reaction",
+    "punchline"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "punchline",
+      "template": "punchline",
+      "params": {
+        "bucket": "#cdd9e1"
+      },
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "punchline-title",
+      "role": "title",
+      "text": "سطل پرنده",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "punchline-caption",
+      "role": "caption",
+      "text": "از ترس، رنگِ سطل پرید!",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

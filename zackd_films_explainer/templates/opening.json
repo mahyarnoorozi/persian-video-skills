@@ -1,0 +1,37 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "object",
+      "template": "object",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "object-title",
+      "role": "title",
+      "text": "چرا کشتی غرق نمی‌شود؟",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "object-caption",
+      "role": "caption",
+      "text": "بخشی از بدنه زیر آب است.",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

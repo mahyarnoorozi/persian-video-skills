@@ -1,0 +1,15 @@
+{
+  "bg": "#f7efdf",
+  "fg": "#191e26",
+  "accent": "#ffda0e",
+  "marker": true,
+  "panel": "#142030",
+  "sub": "#ffffff",
+  "grain": 17,
+  "id": "vox_style_explainer",
+  "modes": [
+    "geography",
+    "columns",
+    "share"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "setup",
+      "template": "setup",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "setup-title",
+      "role": "title",
+      "text": "اولین شب نگهبانی",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "setup-caption",
+      "role": "caption",
+      "text": "از پشت دیوار یک صدا آمد.",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

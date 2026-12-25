@@ -1,0 +1,71 @@
+# اسکیل‌های ویدیوسازی فارسی | Persian Video Skills
+
+۱۲ اسکیل برای ساخت ویدیوهای آموزشی، مستند و داستانی. هر اسکیل قالب‌های قابل ویرایش، موتور حرکت، فونت وزیرمتن و ابزار بررسی چیدمان دارد. اجرای پروژه‌ها به مدل هوش مصنوعی یا کلید API خاصی وابسته نیست.
+
+[**دانلود نسخهٔ ۲**](https://github.com/mahyarnoorozi/persian-video-skills/releases/tag/v2.0.0) · [راهنمای فارسی](README-FA.md) · [گزارش آزمون‌ها](test-results.json)
+
+## گالری ۱۲ سبک
+
+برای دیدن قاب‌های **۱۰۸۰ × ۱۹۲۰** و راهنمای هر سبک، روی تصویر یا نام آن بزن. هر ردیفِ سه‌قابی از چپ به راست، شروع، جزئیات و نتیجه را نشان می‌دهد. این تصاویر خروجی قالب‌های همین مجموعه‌اند.
+
+### نقشه و گزارش تصویری
+
+| [Vox · کلاژ خبری](./vox_style_explainer/) | [3D Map · نقشهٔ رومیزی](./3d-map-explainer/) |
+| :---: | :---: |
+| [![نقشهٔ هرمز، نمودار ستونی و سهم یک قطره از پنج قطره روی کاغذ](vox_style_explainer/references/overview.png)](./vox_style_explainer/) | [![حرکت کشتی روی نقشهٔ سه‌بعدی تنگهٔ هرمز](3d-map-explainer/references/overview.png)](./3d-map-explainer/) |
+| بافت کاغذ، ماژیک زرد و نمایش سهم‌ها | نقشهٔ مایل، پین و حرکت روی مسیر |
+
+[مشاهدهٔ قاب کامل گزارش تنگهٔ هرمز با نقشه، پرچم‌ها و آمار مصرف نفت](vox_style_explainer/references/approved-frames/hormuz.png)
+
+### مستند و داستان تصویری
+
+| [Fern · مستند معمایی](./fern_3d_documentary/) | [Zelva · روایت چندلایه](./zelva_parallax_story/) |
+| :---: | :---: |
+| [![نور روی قفل صندوق و نمای شمش‌ها پس از باز شدن در](fern_3d_documentary/references/overview.png)](./fern_3d_documentary/) | [![فانوس دریایی میان لایه‌های کوه و جنگل در غروب](zelva_parallax_story/references/overview.png)](./zelva_parallax_story/) |
+| نورپردازی کم‌نور، نمای نزدیک و کشف سرنخ | تصویرسازی گرم و حرکت لایه‌ها در عمق |
+
+### مهندسی و فیزیک سه‌بعدی
+
+| [Engineered Within · سازوکارها](./engineered_within_3d/) | [Zack D. Films · فیزیک اجسام](./zackd_films_explainer/) |
+| :---: | :---: |
+| [![دو چرخ‌دندهٔ فلزی با تعداد دندانه‌های متفاوت](engineered_within_3d/references/overview.png)](./engineered_within_3d/) | [![کشتی باری، پیکان وزن و شناوری و نمای سطح آب](zackd_films_explainer/references/overview.png)](./zackd_films_explainer/) |
+| حرکت قطعات، نسبت سرعت و جداسازی پوسته | نمایش جسم، نیروها و تعادل روی آب |
+
+### معما و آموزش علمی
+
+| [All Answers · معمای تصویری](./all_answers_science/) | [MinutePhysics · وایت‌برد علمی](./minutephysics_explainer/) |
+| :---: | :---: |
+| [![سه در، کنار رفتن یک گزینه و آشکار شدن جایزه](all_answers_science/references/overview.png)](./all_answers_science/) | [![طرح ماژیکی آونگ، نیروهای روی گوی و دو نخ با طول‌های متفاوت](minutephysics_explainer/references/overview.png)](./minutephysics_explainer/) |
+| رنگ‌بندی انتخاب، حذف و پاسخ | خط ماژیکی، مسیر حرکت و پیکان‌های نیرو |
+
+### کارتون و طنز
+
+| [CGP Grey · کلاس مصور](./cgp-grey-style/) | [Paint Explainer · کمیک نقاشی](./paint_explainer/) |
+| :---: | :---: |
+| [![مدرس عینکی در کنار نمودار سه گزینه](cgp-grey-style/references/overview.png)](./cgp-grey-style/) | [![واکنش نگهبان قلعه به سطلی که از زمین بلند می‌شود](paint_explainer/references/overview.png)](./paint_explainer/) |
+| مدرس کارتونی، اشاره‌گر و نمودار | دورخط ضخیم، حالت چهره و شوخی تصویری |
+
+### شخصیت‌ها در صحنهٔ سه‌بعدی
+
+| [Rick Clips · کمیک سه‌بعدی](./rick_clips_3d_explainer/) | [Roblox Style · داستان مکعبی](./roblox_style_3d/) |
+| :---: | :---: |
+| [![شخصیت جوهری در کوچه و باز شدن در جعبه](rick_clips_3d_explainer/references/overview.png)](./rick_clips_3d_explainer/) | [![دو شخصیت مکعبی آبی و نارنجی در دو سوی خط خیابان](roblox_style_3d/references/overview.png)](./roblox_style_3d/) |
+| شخصیت دوبعدی با محیط و اشیای سه‌بعدی | حرکت دست، چرخش سر و واکنش شخصیت‌ها |
+
+## شروع سریع
+
+برای استفاده در OpenCode، پوشهٔ کامل سبک دلخواه را در `~/.config/opencode/skills/` یا `.opencode/skills/` پروژه قرار بده. برای اجرای مستقیم هم می‌توانی از ریشهٔ همین مخزن یک پروژهٔ تازه بسازی:
+
+```sh
+node vox_style_explainer/create.mjs ../my-video motion
+cd ../my-video
+npm ci
+npm test
+npm run scan
+```
+
+`motion` یک نمونهٔ شش‌ثانیه‌ای بدون صداست. برای تک‌تصویر، `opening`، `detail` یا `result` را انتخاب کن. در اسکیل Vox، قالب `hormuz` قاب کامل گزارش هرمز را بازسازی می‌کند.
+
+**پیش‌نیازها:** Node.js ۲۰ یا جدیدتر، npm و Chrome یا Chromium. برای صحنه‌های سه‌بعدی WebGL2 و برای خروجی ویدیو FFmpeg و FFprobe لازم است. نصب اولیهٔ بسته‌ها به شبکه یا کش npm نیاز دارد.
+
+متن و زمان‌بندی در `qa/plan.json` و کد صحنه در `components/scene.js` است. پس از هر تغییر دوباره `npm run scan` را اجرا کن. تصاویر و گزارش‌ها را طبق [راهنمای بازبینی](README-FA.md) بررسی کن و سپس `npm run verify` و `npm run export` را اجرا کن.

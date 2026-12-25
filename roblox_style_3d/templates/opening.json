@@ -1,0 +1,37 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "street",
+      "template": "street",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "street-title",
+      "role": "title",
+      "text": "دو طرف خیابان",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "street-caption",
+      "role": "caption",
+      "text": "هیچ‌کس از خط وسط نمی‌گذشت.",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

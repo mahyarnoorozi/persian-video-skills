@@ -1,0 +1,15 @@
+{
+  "bg": "#fbfaf2",
+  "mid": "#f5efe2",
+  "fg": "#202321",
+  "accent": "#f6ce31",
+  "marker": true,
+  "sub": "#222321",
+  "grain": 11,
+  "id": "minutephysics_explainer",
+  "modes": [
+    "swing",
+    "force",
+    "length"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "cutaway",
+      "template": "cutaway",
+      "params": {
+        "turns": 1
+      },
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "cutaway-title",
+      "role": "title",
+      "text": "نسبت سرعت",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "cutaway-caption",
+      "role": "caption",
+      "text": "یک دور چرخ بزرگ، دو دور چرخ کوچک",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

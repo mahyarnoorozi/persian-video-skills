@@ -1,0 +1,37 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "approach",
+      "template": "approach",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "approach-title",
+      "role": "title",
+      "text": "از خلیج فارس",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "approach-caption",
+      "role": "caption",
+      "text": "کشتی به سمت شرق می‌رود.",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

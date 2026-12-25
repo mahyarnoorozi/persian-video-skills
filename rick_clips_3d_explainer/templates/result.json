@@ -1,0 +1,37 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "open",
+      "template": "open",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "open-title",
+      "role": "title",
+      "text": "درِ جعبه تکان خورد",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "open-caption",
+      "role": "caption",
+      "text": "یک نفر آن را از داخل هل داد!",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

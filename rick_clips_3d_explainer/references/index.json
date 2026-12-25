@@ -1,0 +1,17 @@
+{
+  "street": {
+    "file": "benchmarks/street.png",
+    "sha256": "1acb58738206868107c7fb4bd7c7ef914390dd029166797d25a311b6a8bc2a0a",
+    "status": "technical-baseline"
+  },
+  "alarm": {
+    "file": "benchmarks/alarm.png",
+    "sha256": "cab37480a598b3bad98afced573e8f288a4ef8fad4e974d499db7df229e4f35e",
+    "status": "technical-baseline"
+  },
+  "open": {
+    "file": "benchmarks/open.png",
+    "sha256": "a0e944a4c837e9a34de157f7e872b07e831660c609fd63af9412e18fa0786aa5",
+    "status": "technical-baseline"
+  }
+}

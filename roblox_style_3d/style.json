@@ -1,0 +1,15 @@
+{
+  "bg": "#151729",
+  "mid": "#59395a",
+  "fg": "#fff7e5",
+  "accent": "#ffb340",
+  "sub": "#ffe1a3",
+  "rule": true,
+  "grain": 5,
+  "id": "roblox_style_3d",
+  "modes": [
+    "street",
+    "reach",
+    "reaction"
+  ]
+}

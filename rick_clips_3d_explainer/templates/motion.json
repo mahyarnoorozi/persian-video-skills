@@ -1,0 +1,96 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 180,
+  "beats": [
+    {
+      "id": "street",
+      "template": "street",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [
+        15,
+        44
+      ],
+      "from": 0,
+      "to": 60
+    },
+    {
+      "id": "alarm",
+      "template": "alarm",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [
+        75,
+        104
+      ],
+      "from": 60,
+      "to": 120
+    },
+    {
+      "id": "open",
+      "template": "open",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [
+        135,
+        164
+      ],
+      "from": 120,
+      "to": 180
+    }
+  ],
+  "cues": [
+    {
+      "id": "street-title",
+      "role": "title",
+      "text": "جعبه‌ای وسط کوچه",
+      "from": 0,
+      "to": 60
+    },
+    {
+      "id": "street-caption",
+      "role": "caption",
+      "text": "هیچ نشانی روی جعبه نبود.",
+      "from": 0,
+      "to": 60
+    },
+    {
+      "id": "alarm-title",
+      "role": "title",
+      "text": "صدای دوم",
+      "from": 60,
+      "to": 120
+    },
+    {
+      "id": "alarm-caption",
+      "role": "caption",
+      "text": "این بار صدا از داخل جعبه آمد.",
+      "from": 60,
+      "to": 120
+    },
+    {
+      "id": "open-title",
+      "role": "title",
+      "text": "درِ جعبه تکان خورد",
+      "from": 120,
+      "to": 180
+    },
+    {
+      "id": "open-caption",
+      "role": "caption",
+      "text": "یک نفر آن را از داخل هل داد!",
+      "from": 120,
+      "to": 180
+    }
+  ]
+}

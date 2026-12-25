@@ -1,0 +1,96 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 180,
+  "beats": [
+    {
+      "id": "approach",
+      "template": "approach",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [
+        15,
+        44
+      ],
+      "from": 0,
+      "to": 60
+    },
+    {
+      "id": "passage",
+      "template": "passage",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [
+        75,
+        104
+      ],
+      "from": 60,
+      "to": 120
+    },
+    {
+      "id": "departure",
+      "template": "departure",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [
+        135,
+        164
+      ],
+      "from": 120,
+      "to": 180
+    }
+  ],
+  "cues": [
+    {
+      "id": "approach-title",
+      "role": "title",
+      "text": "از خلیج فارس",
+      "from": 0,
+      "to": 60
+    },
+    {
+      "id": "approach-caption",
+      "role": "caption",
+      "text": "کشتی به سمت شرق می‌رود.",
+      "from": 0,
+      "to": 60
+    },
+    {
+      "id": "passage-title",
+      "role": "title",
+      "text": "میان ایران و عمان",
+      "from": 60,
+      "to": 120
+    },
+    {
+      "id": "passage-caption",
+      "role": "caption",
+      "text": "این گذرگاه، تنگهٔ هرمز است.",
+      "from": 60,
+      "to": 120
+    },
+    {
+      "id": "departure-title",
+      "role": "title",
+      "text": "به سوی دریای عمان",
+      "from": 120,
+      "to": 180
+    },
+    {
+      "id": "departure-caption",
+      "role": "caption",
+      "text": "کشتی از تنگه بیرون می‌رود.",
+      "from": 120,
+      "to": 180
+    }
+  ]
+}

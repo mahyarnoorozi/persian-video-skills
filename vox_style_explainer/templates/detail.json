@@ -1,0 +1,43 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "columns",
+      "template": "columns",
+      "params": {
+        "values": [
+          2,
+          4
+        ],
+        "active": 1
+      },
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "columns-title",
+      "role": "title",
+      "text": "مقایسهٔ دو مقدار",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "columns-caption",
+      "role": "caption",
+      "text": "چهار، دو برابرِ دو است.",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "passage",
+      "template": "passage",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "passage-title",
+      "role": "title",
+      "text": "میان ایران و عمان",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "passage-caption",
+      "role": "caption",
+      "text": "این گذرگاه، تنگهٔ هرمز است.",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

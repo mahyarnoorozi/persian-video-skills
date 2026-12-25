@@ -1,0 +1,17 @@
+{
+  "street": {
+    "file": "benchmarks/street.png",
+    "sha256": "8c46d2313274355cc323433a81c5b27bdb7553cabbea0d96c5ed59e00ca31632",
+    "status": "technical-baseline"
+  },
+  "reach": {
+    "file": "benchmarks/reach.png",
+    "sha256": "ba97fbfc92576bb25b6fc7066cd2627810567ef5fb919e55cb25f911be4c64a2",
+    "status": "technical-baseline"
+  },
+  "reaction": {
+    "file": "benchmarks/reaction.png",
+    "sha256": "bc8d7c0f700bd839762fa6e5862e8b9e6e9ad485d4c957e26be5f7b6e1b05cbf",
+    "status": "technical-baseline"
+  }
+}

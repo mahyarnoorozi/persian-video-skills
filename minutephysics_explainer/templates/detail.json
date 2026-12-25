@@ -1,0 +1,39 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "force",
+      "template": "force",
+      "params": {
+        "angle": 0.38
+      },
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "force-title",
+      "role": "title",
+      "text": "دو نیرو روی یک گوی",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "force-caption",
+      "role": "caption",
+      "text": "وزن رو به پایین است.",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

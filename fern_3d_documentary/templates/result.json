@@ -1,0 +1,39 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "discovery",
+      "template": "discovery",
+      "params": {
+        "angle": 1.22
+      },
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "discovery-title",
+      "role": "title",
+      "text": "پشت درِ سنگین",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "discovery-caption",
+      "role": "caption",
+      "text": "دو ردیف شمش پیدا شد.",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

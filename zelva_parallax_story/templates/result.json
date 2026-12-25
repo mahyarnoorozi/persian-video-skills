@@ -1,0 +1,37 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "arrival",
+      "template": "arrival",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "arrival-title",
+      "role": "title",
+      "text": "پیش از تاریکی",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "arrival-caption",
+      "role": "caption",
+      "text": "هنوز راهی به سمت ساحل بود.",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "detail",
+      "template": "detail",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "detail-title",
+      "role": "title",
+      "text": "آخرین نشانه",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "detail-caption",
+      "role": "caption",
+      "text": "عقربهٔ قفل چرخید.",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

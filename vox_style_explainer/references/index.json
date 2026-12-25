@@ -1,0 +1,22 @@
+{
+  "geography": {
+    "file": "benchmarks/geography.png",
+    "sha256": "0676e569d5414a095c1b7ac0349e97be12e44ee05b41a8f3de042c25be1a4828",
+    "status": "technical-baseline"
+  },
+  "columns": {
+    "file": "benchmarks/columns.png",
+    "sha256": "c42739c46bdf3c3e9dd56f69632f80105a414140f215fd13dd02ff8851a951c0",
+    "status": "technical-baseline"
+  },
+  "share": {
+    "file": "benchmarks/share.png",
+    "sha256": "fb5cd1e8aa808e286b5cc9e2e9537b870724f88a9c07be6f361b14838ac7ca9b",
+    "status": "technical-baseline"
+  },
+  "hormuz": {
+    "file": "approved-frames/hormuz.png",
+    "sha256": "618bfcf9a99615423c6f0e301fb650bf053a155f6b18fbb243b02cc985bcf9d9",
+    "status": "user-preferred"
+  }
+}

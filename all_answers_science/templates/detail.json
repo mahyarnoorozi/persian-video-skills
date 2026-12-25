@@ -1,0 +1,39 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "eliminate",
+      "template": "eliminate",
+      "params": {
+        "pick": 0
+      },
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "eliminate-title",
+      "role": "title",
+      "text": "یک در کنار رفت",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "eliminate-caption",
+      "role": "caption",
+      "text": "مجری یک درِ خالی را نشان داد.",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 180,
+  "beats": [
+    {
+      "id": "horizon",
+      "template": "horizon",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [
+        15,
+        44
+      ],
+      "from": 0,
+      "to": 60
+    },
+    {
+      "id": "crossing",
+      "template": "crossing",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [
+        75,
+        104
+      ],
+      "from": 60,
+      "to": 120
+    },
+    {
+      "id": "arrival",
+      "template": "arrival",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [
+        135,
+        164
+      ],
+      "from": 120,
+      "to": 180
+    }
+  ],
+  "cues": [
+    {
+      "id": "horizon-title",
+      "role": "title",
+      "text": "آخرین فانوس",
+      "from": 0,
+      "to": 60
+    },
+    {
+      "id": "horizon-caption",
+      "role": "caption",
+      "text": "خورشید پشت کوه می‌رفت.",
+      "from": 0,
+      "to": 60
+    },
+    {
+      "id": "crossing-title",
+      "role": "title",
+      "text": "آن سوی جنگل",
+      "from": 60,
+      "to": 120
+    },
+    {
+      "id": "crossing-caption",
+      "role": "caption",
+      "text": "مسافر نور برج را دید.",
+      "from": 60,
+      "to": 120
+    },
+    {
+      "id": "arrival-title",
+      "role": "title",
+      "text": "پیش از تاریکی",
+      "from": 120,
+      "to": 180
+    },
+    {
+      "id": "arrival-caption",
+      "role": "caption",
+      "text": "هنوز راهی به سمت ساحل بود.",
+      "from": 120,
+      "to": 180
+    }
+  ]
+}

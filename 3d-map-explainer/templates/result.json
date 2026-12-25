@@ -1,0 +1,37 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "departure",
+      "template": "departure",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "departure-title",
+      "role": "title",
+      "text": "به سوی دریای عمان",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "departure-caption",
+      "role": "caption",
+      "text": "کشتی از تنگه بیرون می‌رود.",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

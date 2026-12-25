@@ -1,0 +1,44 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "lesson",
+      "template": "lesson",
+      "params": {
+        "values": [
+          2,
+          5,
+          3
+        ],
+        "active": 1
+      },
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "lesson-title",
+      "role": "title",
+      "text": "ده رأی، سه گزینه",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "lesson-caption",
+      "role": "caption",
+      "text": "نتیجه را روی نمودار ببین.",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

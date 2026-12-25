@@ -1,0 +1,17 @@
+{
+  "object": {
+    "file": "benchmarks/object.png",
+    "sha256": "a809315986bcf13273a775241f7832453e133622ddb41e346005e868139aa186",
+    "status": "technical-baseline"
+  },
+  "balance": {
+    "file": "benchmarks/balance.png",
+    "sha256": "45adbecedbe925f61150da190c5732d0cc04595cbb7810be4cccd8ee7085cb1d",
+    "status": "technical-baseline"
+  },
+  "waterline": {
+    "file": "benchmarks/waterline.png",
+    "sha256": "0ddb6152afa0e3f629d07201e8cd48062e3579590f5858b606b5d204654bc522",
+    "status": "technical-baseline"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "waterline",
+      "template": "waterline",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "waterline-title",
+      "role": "title",
+      "text": "وقتی کشتی در تعادل است",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "waterline-caption",
+      "role": "caption",
+      "text": "نیروی شناوری با وزن برابر است.",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

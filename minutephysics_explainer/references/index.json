@@ -1,0 +1,17 @@
+{
+  "swing": {
+    "file": "benchmarks/swing.png",
+    "sha256": "236d99768e3e7d386093a0acf7280ac03caf5c437eed600ce47afbc0af4007c1",
+    "status": "technical-baseline"
+  },
+  "force": {
+    "file": "benchmarks/force.png",
+    "sha256": "f982e95517c083954e17d09c29fa20cfcc61999e0a86756f49293e1b2e41a9a3",
+    "status": "technical-baseline"
+  },
+  "length": {
+    "file": "benchmarks/length.png",
+    "sha256": "04baf2b27a4b9400294fa938bca914f4cb603a3cd2b091da78a1631d437d37bb",
+    "status": "technical-baseline"
+  }
+}

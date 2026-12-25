@@ -1,0 +1,98 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 180,
+  "beats": [
+    {
+      "id": "arrival",
+      "template": "arrival",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [
+        15,
+        44
+      ],
+      "from": 0,
+      "to": 60
+    },
+    {
+      "id": "detail",
+      "template": "detail",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [
+        75,
+        104
+      ],
+      "from": 60,
+      "to": 120
+    },
+    {
+      "id": "discovery",
+      "template": "discovery",
+      "params": {
+        "angle": 1.22
+      },
+      "focus": [
+        "hero"
+      ],
+      "checks": [
+        135,
+        164
+      ],
+      "from": 120,
+      "to": 180
+    }
+  ],
+  "cues": [
+    {
+      "id": "arrival-title",
+      "role": "title",
+      "text": "صندوق آخر راهرو",
+      "from": 0,
+      "to": 60
+    },
+    {
+      "id": "arrival-caption",
+      "role": "caption",
+      "text": "درِ صندوق نیمه‌باز بود.",
+      "from": 0,
+      "to": 60
+    },
+    {
+      "id": "detail-title",
+      "role": "title",
+      "text": "آخرین نشانه",
+      "from": 60,
+      "to": 120
+    },
+    {
+      "id": "detail-caption",
+      "role": "caption",
+      "text": "عقربهٔ قفل چرخید.",
+      "from": 60,
+      "to": 120
+    },
+    {
+      "id": "discovery-title",
+      "role": "title",
+      "text": "پشت درِ سنگین",
+      "from": 120,
+      "to": 180
+    },
+    {
+      "id": "discovery-caption",
+      "role": "caption",
+      "text": "دو ردیف شمش پیدا شد.",
+      "from": 120,
+      "to": 180
+    }
+  ]
+}

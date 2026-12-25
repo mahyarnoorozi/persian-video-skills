@@ -1,0 +1,58 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "frames": 1,
+  "fps": 30,
+  "voice": "none",
+  "inputs": [
+    "data"
+  ],
+  "insets": [
+    76,
+    114,
+    76,
+    114
+  ],
+  "insetSource": "Standalone 1080×1920 still; supplied frame uses 54–70 px at sides and 80–95 px top/bottom. Insets increased to keep the full cards inside print margins; no player overlay.",
+  "beats": [
+    {
+      "id": "hormuz",
+      "from": 0,
+      "to": 1,
+      "focus": [
+        "strait",
+        "ship1",
+        "ship2",
+        "ship3",
+        "ir",
+        "om",
+        "ae"
+      ],
+      "checks": []
+    }
+  ],
+  "cues": [
+    {
+      "id": "headline",
+      "role": "title",
+      "text": "تنگهٔ هرمز\nگلوگاه نفت جهان",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "share",
+      "role": "label",
+      "text": "حدود ۲۰٪ از مصرف نفت جهان",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "oil",
+      "role": "caption",
+      "text": "در سال ۲۰۲۴، روزانه ۲۰ میلیون بشکه نفت\nاز این تنگه گذشت.",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

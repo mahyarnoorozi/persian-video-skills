@@ -1,0 +1,10 @@
+import {build} from 'vite';
+import fs from 'node:fs';
+import {spawnSync} from 'node:child_process';
+import {chrome} from './system.mjs';
+fs.rmSync('qa/scan.json',{force:true});
+process.env.CHROME_PATH=chrome();
+await build({logLevel:'error'});
+const run=spawnSync(process.execPath,['video-qa/gate.mjs','scan'],{stdio:'inherit'});
+if(run.status!==0)process.exit(run.status??1);
+console.log('Compare references on the LEFT with this build on the RIGHT in qa/compare/. Record real observations in qa/visual.json.');

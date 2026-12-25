@@ -1,0 +1,15 @@
+{
+  "bg": "#050912",
+  "mid": "#192638",
+  "fg": "#f5ede0",
+  "accent": "#d39351",
+  "sub": "#fff6e9",
+  "rule": true,
+  "grain": 10,
+  "id": "fern_3d_documentary",
+  "modes": [
+    "arrival",
+    "detail",
+    "discovery"
+  ]
+}

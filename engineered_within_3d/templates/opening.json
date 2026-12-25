@@ -1,0 +1,39 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "assembly",
+      "template": "assembly",
+      "params": {
+        "turns": 0.2
+      },
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "assembly-title",
+      "role": "title",
+      "text": "داخل جعبه‌دنده",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "assembly-caption",
+      "role": "caption",
+      "text": "چرخ بزرگ ۲۰ دندانه دارد.",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "bg": "#080f1f",
+  "mid": "#213758",
+  "fg": "#f6fafc",
+  "accent": "#ffa65e",
+  "rule": true,
+  "sub": "#ffd79e",
+  "id": "engineered_within_3d",
+  "modes": [
+    "assembly",
+    "drive",
+    "cutaway"
+  ]
+}

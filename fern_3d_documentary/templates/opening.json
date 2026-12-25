@@ -1,0 +1,37 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "arrival",
+      "template": "arrival",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "arrival-title",
+      "role": "title",
+      "text": "صندوق آخر راهرو",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "arrival-caption",
+      "role": "caption",
+      "text": "درِ صندوق نیمه‌باز بود.",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

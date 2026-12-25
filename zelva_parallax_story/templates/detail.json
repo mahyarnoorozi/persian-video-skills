@@ -1,0 +1,37 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "crossing",
+      "template": "crossing",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "crossing-title",
+      "role": "title",
+      "text": "آن سوی جنگل",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "crossing-caption",
+      "role": "caption",
+      "text": "مسافر نور برج را دید.",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

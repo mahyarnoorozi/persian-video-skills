@@ -1,0 +1,17 @@
+{
+  "approach": {
+    "file": "benchmarks/approach.png",
+    "sha256": "0450584a9f746a23e686f2b3be740f4554b74476d7ece981fcac99cda1ffe3aa",
+    "status": "technical-baseline"
+  },
+  "passage": {
+    "file": "benchmarks/passage.png",
+    "sha256": "a921b1070f0c6338bc84c841a6cc60ab352c0ca6096f3b24909faf1fa90563e4",
+    "status": "technical-baseline"
+  },
+  "departure": {
+    "file": "benchmarks/departure.png",
+    "sha256": "c8362af3970db34820564c2d25808fc7eeef098e36d0c093ec507ba0ed07515f",
+    "status": "technical-baseline"
+  }
+}

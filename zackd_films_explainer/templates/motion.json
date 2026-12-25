@@ -1,0 +1,96 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 180,
+  "beats": [
+    {
+      "id": "object",
+      "template": "object",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [
+        15,
+        44
+      ],
+      "from": 0,
+      "to": 60
+    },
+    {
+      "id": "balance",
+      "template": "balance",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [
+        75,
+        104
+      ],
+      "from": 60,
+      "to": 120
+    },
+    {
+      "id": "waterline",
+      "template": "waterline",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [
+        135,
+        164
+      ],
+      "from": 120,
+      "to": 180
+    }
+  ],
+  "cues": [
+    {
+      "id": "object-title",
+      "role": "title",
+      "text": "چرا کشتی غرق نمی‌شود؟",
+      "from": 0,
+      "to": 60
+    },
+    {
+      "id": "object-caption",
+      "role": "caption",
+      "text": "بخشی از بدنه زیر آب است.",
+      "from": 0,
+      "to": 60
+    },
+    {
+      "id": "balance-title",
+      "role": "title",
+      "text": "وزن و شناوری",
+      "from": 60,
+      "to": 120
+    },
+    {
+      "id": "balance-caption",
+      "role": "caption",
+      "text": "آب کشتی را به بالا می‌راند.",
+      "from": 60,
+      "to": 120
+    },
+    {
+      "id": "waterline-title",
+      "role": "title",
+      "text": "وقتی کشتی در تعادل است",
+      "from": 120,
+      "to": 180
+    },
+    {
+      "id": "waterline-caption",
+      "role": "caption",
+      "text": "نیروی شناوری با وزن برابر است.",
+      "from": 120,
+      "to": 180
+    }
+  ]
+}

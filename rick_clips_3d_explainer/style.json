@@ -1,0 +1,16 @@
+{
+  "bg": "#fae3b9",
+  "mid": "#efc37d",
+  "fg": "#28212a",
+  "accent": "#f8c02c",
+  "sub": "#fff9ed",
+  "panel": "#352630",
+  "marker": true,
+  "grain": 11,
+  "id": "rick_clips_3d_explainer",
+  "modes": [
+    "street",
+    "alarm",
+    "open"
+  ]
+}

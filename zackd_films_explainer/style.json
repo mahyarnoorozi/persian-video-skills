@@ -1,0 +1,15 @@
+{
+  "bg": "#e2f1f8",
+  "mid": "#b2d8e9",
+  "fg": "#102e47",
+  "accent": "#ffd344",
+  "marker": true,
+  "panel": "#142b40",
+  "sub": "#fff",
+  "id": "zackd_films_explainer",
+  "modes": [
+    "object",
+    "balance",
+    "waterline"
+  ]
+}

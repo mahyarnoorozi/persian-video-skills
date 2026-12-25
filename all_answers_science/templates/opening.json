@@ -1,0 +1,39 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "choose",
+      "template": "choose",
+      "params": {
+        "pick": 0
+      },
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "choose-title",
+      "role": "title",
+      "text": "کدام در را انتخاب می‌کنی؟",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "choose-caption",
+      "role": "caption",
+      "text": "فقط پشت یک در جایزه است.",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

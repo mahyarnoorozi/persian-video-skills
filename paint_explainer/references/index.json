@@ -1,0 +1,17 @@
+{
+  "setup": {
+    "file": "benchmarks/setup.png",
+    "sha256": "629866e7719e78d7d29406ebc8cbcf972cbeb1c67e60431eef3f43edad59a46b",
+    "status": "technical-baseline"
+  },
+  "reaction": {
+    "file": "benchmarks/reaction.png",
+    "sha256": "55775a823bfe667128c699685e22626dfde5b9fe39bb92cfd224720a38373d58",
+    "status": "technical-baseline"
+  },
+  "punchline": {
+    "file": "benchmarks/punchline.png",
+    "sha256": "42f23dd092232fb9e17a8219bc0600745ea1cf59b499e5ba276440935bbf2ab7",
+    "status": "technical-baseline"
+  }
+}

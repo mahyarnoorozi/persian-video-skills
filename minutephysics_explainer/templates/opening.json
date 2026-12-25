@@ -1,0 +1,39 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "swing",
+      "template": "swing",
+      "params": {
+        "angle": 0.48
+      },
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "swing-title",
+      "role": "title",
+      "text": "رفت‌وبرگشت آونگ",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "swing-caption",
+      "role": "caption",
+      "text": "گوی از کجا برمی‌گردد؟",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

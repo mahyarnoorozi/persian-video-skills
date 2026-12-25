@@ -1,0 +1,17 @@
+{
+  "assembly": {
+    "file": "benchmarks/assembly.png",
+    "sha256": "1c2647f8f3b716e46bb5f0e03aa9b641c86a05aed7251b07335410bde40667d0",
+    "status": "technical-baseline"
+  },
+  "drive": {
+    "file": "benchmarks/drive.png",
+    "sha256": "3c48037bc14fe7cf82738e37911ba14b87bdcdb13fceb3aba195bfb9205fbf29",
+    "status": "technical-baseline"
+  },
+  "cutaway": {
+    "file": "benchmarks/cutaway.png",
+    "sha256": "f22fb1e42fa0ac9c3c9f0bdb71c530b0cce19c837b526ce4ceca0c610220daab",
+    "status": "technical-baseline"
+  }
+}

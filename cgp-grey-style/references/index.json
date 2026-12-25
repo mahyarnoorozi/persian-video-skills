@@ -1,0 +1,17 @@
+{
+  "lesson": {
+    "file": "benchmarks/lesson.png",
+    "sha256": "f019b44995b088983527a92e513f9c920a48f1f932ba77e6343d474e4693b994",
+    "status": "technical-baseline"
+  },
+  "compare": {
+    "file": "benchmarks/compare.png",
+    "sha256": "6822dd57bd8ec038f11fe46caed06022aa5e77891bf1d25d36384d4790c2f13c",
+    "status": "technical-baseline"
+  },
+  "verdict": {
+    "file": "benchmarks/verdict.png",
+    "sha256": "04fdda477cf4fd51664ab379a145b9c171201e1dc6ad6051290eb20b2349ea96",
+    "status": "technical-baseline"
+  }
+}

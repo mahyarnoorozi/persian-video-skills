@@ -1,0 +1,117 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 180,
+  "beats": [
+    {
+      "id": "lesson",
+      "template": "lesson",
+      "params": {
+        "values": [
+          2,
+          5,
+          3
+        ],
+        "active": 1
+      },
+      "focus": [
+        "hero"
+      ],
+      "checks": [
+        15,
+        44
+      ],
+      "from": 0,
+      "to": 60
+    },
+    {
+      "id": "compare",
+      "template": "compare",
+      "params": {
+        "values": [
+          2,
+          5,
+          3
+        ],
+        "active": 1
+      },
+      "focus": [
+        "hero"
+      ],
+      "checks": [
+        75,
+        104
+      ],
+      "from": 60,
+      "to": 120
+    },
+    {
+      "id": "verdict",
+      "template": "verdict",
+      "params": {
+        "values": [
+          2,
+          5,
+          3
+        ],
+        "active": 1
+      },
+      "focus": [
+        "hero"
+      ],
+      "checks": [
+        135,
+        164
+      ],
+      "from": 120,
+      "to": 180
+    }
+  ],
+  "cues": [
+    {
+      "id": "lesson-title",
+      "role": "title",
+      "text": "ده رأی، سه گزینه",
+      "from": 0,
+      "to": 60
+    },
+    {
+      "id": "lesson-caption",
+      "role": "caption",
+      "text": "نتیجه را روی نمودار ببین.",
+      "from": 0,
+      "to": 60
+    },
+    {
+      "id": "compare-title",
+      "role": "title",
+      "text": "کدام گزینه پیش افتاد؟",
+      "from": 60,
+      "to": 120
+    },
+    {
+      "id": "compare-caption",
+      "role": "caption",
+      "text": "گزینهٔ وسط پنج رأی دارد.",
+      "from": 60,
+      "to": 120
+    },
+    {
+      "id": "verdict-title",
+      "role": "title",
+      "text": "نصف رأی‌ها",
+      "from": 120,
+      "to": 180
+    },
+    {
+      "id": "verdict-caption",
+      "role": "caption",
+      "text": "پنج رأی از ده رأی",
+      "from": 120,
+      "to": 180
+    }
+  ]
+}

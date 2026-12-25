@@ -1,0 +1,37 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "horizon",
+      "template": "horizon",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "horizon-title",
+      "role": "title",
+      "text": "آخرین فانوس",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "horizon-caption",
+      "role": "caption",
+      "text": "خورشید پشت کوه می‌رفت.",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

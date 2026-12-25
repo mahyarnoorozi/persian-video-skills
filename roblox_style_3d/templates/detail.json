@@ -1,0 +1,37 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "reach",
+      "template": "reach",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "reach-title",
+      "role": "title",
+      "text": "یک حرکت عجیب",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "reach-caption",
+      "role": "caption",
+      "text": "پسر آبی دستش را دراز کرد.",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

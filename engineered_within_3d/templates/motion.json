@@ -1,0 +1,102 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 180,
+  "beats": [
+    {
+      "id": "assembly",
+      "template": "assembly",
+      "params": {
+        "turns": 0.2
+      },
+      "focus": [
+        "hero"
+      ],
+      "checks": [
+        15,
+        44
+      ],
+      "from": 0,
+      "to": 60
+    },
+    {
+      "id": "drive",
+      "template": "drive",
+      "params": {
+        "turns": 0.35
+      },
+      "focus": [
+        "hero"
+      ],
+      "checks": [
+        75,
+        104
+      ],
+      "from": 60,
+      "to": 120
+    },
+    {
+      "id": "cutaway",
+      "template": "cutaway",
+      "params": {
+        "turns": 1
+      },
+      "focus": [
+        "hero"
+      ],
+      "checks": [
+        135,
+        164
+      ],
+      "from": 120,
+      "to": 180
+    }
+  ],
+  "cues": [
+    {
+      "id": "assembly-title",
+      "role": "title",
+      "text": "داخل جعبه‌دنده",
+      "from": 0,
+      "to": 60
+    },
+    {
+      "id": "assembly-caption",
+      "role": "caption",
+      "text": "چرخ بزرگ ۲۰ دندانه دارد.",
+      "from": 0,
+      "to": 60
+    },
+    {
+      "id": "drive-title",
+      "role": "title",
+      "text": "دو چرخ، دو جهت",
+      "from": 60,
+      "to": 120
+    },
+    {
+      "id": "drive-caption",
+      "role": "caption",
+      "text": "چرخ کوچک در جهت مخالف می‌گردد.",
+      "from": 60,
+      "to": 120
+    },
+    {
+      "id": "cutaway-title",
+      "role": "title",
+      "text": "نسبت سرعت",
+      "from": 120,
+      "to": 180
+    },
+    {
+      "id": "cutaway-caption",
+      "role": "caption",
+      "text": "یک دور چرخ بزرگ، دو دور چرخ کوچک",
+      "from": 120,
+      "to": 180
+    }
+  ]
+}

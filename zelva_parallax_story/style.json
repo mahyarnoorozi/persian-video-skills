@@ -1,0 +1,15 @@
+{
+  "bg": "#202e32",
+  "mid": "#985e48",
+  "fg": "#ffe9be",
+  "accent": "#e4a657",
+  "sub": "#fff5da",
+  "rule": true,
+  "grain": 16,
+  "id": "zelva_parallax_story",
+  "modes": [
+    "horizon",
+    "crossing",
+    "arrival"
+  ]
+}

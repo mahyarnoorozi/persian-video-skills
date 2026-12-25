@@ -1,0 +1,40 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "share",
+      "template": "share",
+      "params": {
+        "part": 1,
+        "total": 5
+      },
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "share-title",
+      "role": "title",
+      "text": "یک سهم از پنج سهم",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "share-caption",
+      "role": "caption",
+      "text": "یک‌پنجم یعنی ۲۰٪",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

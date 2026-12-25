@@ -1,0 +1,102 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 180,
+  "beats": [
+    {
+      "id": "choose",
+      "template": "choose",
+      "params": {
+        "pick": 0
+      },
+      "focus": [
+        "hero"
+      ],
+      "checks": [
+        15,
+        44
+      ],
+      "from": 0,
+      "to": 60
+    },
+    {
+      "id": "eliminate",
+      "template": "eliminate",
+      "params": {
+        "pick": 0
+      },
+      "focus": [
+        "hero"
+      ],
+      "checks": [
+        75,
+        104
+      ],
+      "from": 60,
+      "to": 120
+    },
+    {
+      "id": "reveal",
+      "template": "reveal",
+      "params": {
+        "pick": 0
+      },
+      "focus": [
+        "hero"
+      ],
+      "checks": [
+        135,
+        164
+      ],
+      "from": 120,
+      "to": 180
+    }
+  ],
+  "cues": [
+    {
+      "id": "choose-title",
+      "role": "title",
+      "text": "کدام در را انتخاب می‌کنی؟",
+      "from": 0,
+      "to": 60
+    },
+    {
+      "id": "choose-caption",
+      "role": "caption",
+      "text": "فقط پشت یک در جایزه است.",
+      "from": 0,
+      "to": 60
+    },
+    {
+      "id": "eliminate-title",
+      "role": "title",
+      "text": "یک در کنار رفت",
+      "from": 60,
+      "to": 120
+    },
+    {
+      "id": "eliminate-caption",
+      "role": "caption",
+      "text": "مجری یک درِ خالی را نشان داد.",
+      "from": 60,
+      "to": 120
+    },
+    {
+      "id": "reveal-title",
+      "role": "title",
+      "text": "اگر انتخابت را عوض کنی؟",
+      "from": 120,
+      "to": 180
+    },
+    {
+      "id": "reveal-caption",
+      "role": "caption",
+      "text": "این بار جایزه پشت درِ سمت راست بود.",
+      "from": 120,
+      "to": 180
+    }
+  ]
+}

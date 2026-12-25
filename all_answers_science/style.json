@@ -1,0 +1,15 @@
+{
+  "bg": "#09112b",
+  "mid": "#182e59",
+  "fg": "#edf3ff",
+  "accent": "#61efd0",
+  "sub": "#f4f7ff",
+  "rule": true,
+  "grain": 5,
+  "id": "all_answers_science",
+  "modes": [
+    "choose",
+    "eliminate",
+    "reveal"
+  ]
+}

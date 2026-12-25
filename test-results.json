@@ -1,0 +1,290 @@
+[
+  {
+    "skill": "vox_style_explainer",
+    "passed": 39,
+    "frames": 180,
+    "inspect": 15,
+    "diffs": [
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      },
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      },
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      }
+    ],
+    "warnings": [],
+    "unreviewedBlocked": true,
+    "negative": "Outside safe/role area: geography-title",
+    "reverse": 15
+  },
+  {
+    "skill": "all_answers_science",
+    "passed": 39,
+    "frames": 180,
+    "inspect": 15,
+    "diffs": [
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      },
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      },
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      }
+    ],
+    "warnings": [],
+    "unreviewedBlocked": true,
+    "negative": "Outside safe/role area: choose-title",
+    "reverse": 15
+  },
+  {
+    "skill": "cgp-grey-style",
+    "passed": 39,
+    "frames": 180,
+    "inspect": 15,
+    "diffs": [
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      },
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      },
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      }
+    ],
+    "warnings": [],
+    "unreviewedBlocked": true,
+    "negative": "Outside safe/role area: lesson-title",
+    "reverse": 15
+  },
+  {
+    "skill": "minutephysics_explainer",
+    "passed": 39,
+    "frames": 180,
+    "inspect": 15,
+    "diffs": [
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      },
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      },
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      }
+    ],
+    "warnings": [],
+    "unreviewedBlocked": true,
+    "negative": "Outside safe/role area: swing-title",
+    "reverse": 15
+  },
+  {
+    "skill": "paint_explainer",
+    "passed": 39,
+    "frames": 180,
+    "inspect": 15,
+    "diffs": [
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      },
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      },
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      }
+    ],
+    "warnings": [],
+    "unreviewedBlocked": true,
+    "negative": "Outside safe/role area: setup-title",
+    "reverse": 15
+  },
+  {
+    "skill": "engineered_within_3d",
+    "passed": 39,
+    "frames": 180,
+    "inspect": 15,
+    "diffs": [
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      },
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      },
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      }
+    ],
+    "warnings": [],
+    "unreviewedBlocked": true,
+    "negative": "Outside safe/role area: assembly-title",
+    "reverse": 15
+  },
+  {
+    "skill": "zackd_films_explainer",
+    "passed": 39,
+    "frames": 180,
+    "inspect": 15,
+    "diffs": [
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      },
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      },
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      }
+    ],
+    "warnings": [],
+    "unreviewedBlocked": true,
+    "negative": "Outside safe/role area: object-title",
+    "reverse": 15
+  },
+  {
+    "skill": "fern_3d_documentary",
+    "passed": 39,
+    "frames": 180,
+    "inspect": 15,
+    "diffs": [
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      },
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      },
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      }
+    ],
+    "warnings": [],
+    "unreviewedBlocked": true,
+    "negative": "Outside safe/role area: arrival-title",
+    "reverse": 15
+  },
+  {
+    "skill": "roblox_style_3d",
+    "passed": 39,
+    "frames": 180,
+    "inspect": 15,
+    "diffs": [
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      },
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      },
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      }
+    ],
+    "warnings": [],
+    "unreviewedBlocked": true,
+    "negative": "Outside safe/role area: street-title",
+    "reverse": 15
+  },
+  {
+    "skill": "3d-map-explainer",
+    "passed": 39,
+    "frames": 180,
+    "inspect": 15,
+    "diffs": [
+      {
+        "meanError": 0.0005353009259259259,
+        "changedRatio": 0
+      },
+      {
+        "meanError": 0.0005354616769547325,
+        "changedRatio": 0
+      },
+      {
+        "meanError": 0.0005184220679012346,
+        "changedRatio": 0
+      }
+    ],
+    "warnings": [],
+    "unreviewedBlocked": true,
+    "negative": "Outside safe/role area: approach-title",
+    "reverse": 15
+  },
+  {
+    "skill": "rick_clips_3d_explainer",
+    "passed": 39,
+    "frames": 180,
+    "inspect": 15,
+    "diffs": [
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      },
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      },
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      }
+    ],
+    "warnings": [],
+    "unreviewedBlocked": true,
+    "negative": "Outside safe/role area: street-title",
+    "reverse": 15
+  },
+  {
+    "skill": "zelva_parallax_story",
+    "passed": 39,
+    "frames": 180,
+    "inspect": 15,
+    "diffs": [
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      },
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      },
+      {
+        "meanError": 0,
+        "changedRatio": 0
+      }
+    ],
+    "warnings": [],
+    "unreviewedBlocked": true,
+    "negative": "Outside safe/role area: horizon-title",
+    "reverse": 15
+  }
+]

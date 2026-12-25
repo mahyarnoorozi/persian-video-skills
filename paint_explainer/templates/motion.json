@@ -1,0 +1,98 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 180,
+  "beats": [
+    {
+      "id": "setup",
+      "template": "setup",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [
+        15,
+        44
+      ],
+      "from": 0,
+      "to": 60
+    },
+    {
+      "id": "reaction",
+      "template": "reaction",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [
+        75,
+        104
+      ],
+      "from": 60,
+      "to": 120
+    },
+    {
+      "id": "punchline",
+      "template": "punchline",
+      "params": {
+        "bucket": "#cdd9e1"
+      },
+      "focus": [
+        "hero"
+      ],
+      "checks": [
+        135,
+        164
+      ],
+      "from": 120,
+      "to": 180
+    }
+  ],
+  "cues": [
+    {
+      "id": "setup-title",
+      "role": "title",
+      "text": "اولین شب نگهبانی",
+      "from": 0,
+      "to": 60
+    },
+    {
+      "id": "setup-caption",
+      "role": "caption",
+      "text": "از پشت دیوار یک صدا آمد.",
+      "from": 0,
+      "to": 60
+    },
+    {
+      "id": "reaction-title",
+      "role": "title",
+      "text": "چه کسی آنجاست؟",
+      "from": 60,
+      "to": 120
+    },
+    {
+      "id": "reaction-caption",
+      "role": "caption",
+      "text": "سطل از جایش بلند شد!",
+      "from": 60,
+      "to": 120
+    },
+    {
+      "id": "punchline-title",
+      "role": "title",
+      "text": "سطل پرنده",
+      "from": 120,
+      "to": 180
+    },
+    {
+      "id": "punchline-caption",
+      "role": "caption",
+      "text": "از ترس، رنگِ سطل پرید!",
+      "from": 120,
+      "to": 180
+    }
+  ]
+}

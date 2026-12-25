@@ -1,0 +1,105 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 180,
+  "beats": [
+    {
+      "id": "geography",
+      "template": "geography",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [
+        15,
+        44
+      ],
+      "from": 0,
+      "to": 60
+    },
+    {
+      "id": "columns",
+      "template": "columns",
+      "params": {
+        "values": [
+          2,
+          4
+        ],
+        "active": 1
+      },
+      "focus": [
+        "hero"
+      ],
+      "checks": [
+        75,
+        104
+      ],
+      "from": 60,
+      "to": 120
+    },
+    {
+      "id": "share",
+      "template": "share",
+      "params": {
+        "part": 1,
+        "total": 5
+      },
+      "focus": [
+        "hero"
+      ],
+      "checks": [
+        135,
+        164
+      ],
+      "from": 120,
+      "to": 180
+    }
+  ],
+  "cues": [
+    {
+      "id": "geography-title",
+      "role": "title",
+      "text": "تنگهٔ هرمز",
+      "from": 0,
+      "to": 60
+    },
+    {
+      "id": "geography-caption",
+      "role": "caption",
+      "text": "مسیر میان ایران و عمان",
+      "from": 0,
+      "to": 60
+    },
+    {
+      "id": "columns-title",
+      "role": "title",
+      "text": "مقایسهٔ دو مقدار",
+      "from": 60,
+      "to": 120
+    },
+    {
+      "id": "columns-caption",
+      "role": "caption",
+      "text": "چهار، دو برابرِ دو است.",
+      "from": 60,
+      "to": 120
+    },
+    {
+      "id": "share-title",
+      "role": "title",
+      "text": "یک سهم از پنج سهم",
+      "from": 120,
+      "to": 180
+    },
+    {
+      "id": "share-caption",
+      "role": "caption",
+      "text": "یک‌پنجم یعنی ۲۰٪",
+      "from": 120,
+      "to": 180
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "arrival": {
+    "file": "benchmarks/arrival.png",
+    "sha256": "05924fc2332e03d521d1d01ece7ec3213b80715035e3cf8ecd25ce3722ef4b67",
+    "status": "technical-baseline"
+  },
+  "detail": {
+    "file": "benchmarks/detail.png",
+    "sha256": "6db33148a0d3d3a79cb9a7506e56f38a07a134b1fcd04de8a7179f30960f83b4",
+    "status": "technical-baseline"
+  },
+  "discovery": {
+    "file": "benchmarks/discovery.png",
+    "sha256": "12a1def4bb3f9f8b52fe4bc662600d87b61b1f563b11da0bd8d9cfb80f344669",
+    "status": "technical-baseline"
+  }
+}

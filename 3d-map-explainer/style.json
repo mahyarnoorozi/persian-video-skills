@@ -1,0 +1,15 @@
+{
+  "bg": "#092e6c",
+  "mid": "#1356a7",
+  "fg": "#fff",
+  "accent": "#ffdc32",
+  "sub": "#fff",
+  "rule": true,
+  "grain": 4,
+  "id": "3d-map-explainer",
+  "modes": [
+    "approach",
+    "passage",
+    "departure"
+  ]
+}

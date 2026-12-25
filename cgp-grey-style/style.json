@@ -1,0 +1,14 @@
+{
+  "bg": "#babbbe",
+  "mid": "#e1e1dc",
+  "fg": "#20222a",
+  "accent": "#c3372c",
+  "banner": "#b9312d",
+  "sub": "#17181d",
+  "id": "cgp-grey-style",
+  "modes": [
+    "lesson",
+    "compare",
+    "verdict"
+  ]
+}

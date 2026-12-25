@@ -1,0 +1,44 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "verdict",
+      "template": "verdict",
+      "params": {
+        "values": [
+          2,
+          5,
+          3
+        ],
+        "active": 1
+      },
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "verdict-title",
+      "role": "title",
+      "text": "نصف رأی‌ها",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "verdict-caption",
+      "role": "caption",
+      "text": "پنج رأی از ده رأی",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

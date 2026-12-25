@@ -1,0 +1,37 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "balance",
+      "template": "balance",
+      "params": {},
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "balance-title",
+      "role": "title",
+      "text": "وزن و شناوری",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "balance-caption",
+      "role": "caption",
+      "text": "آب کشتی را به بالا می‌راند.",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

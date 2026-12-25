@@ -1,0 +1,39 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "length",
+      "template": "length",
+      "params": {
+        "angle": 0.32
+      },
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "length-title",
+      "role": "title",
+      "text": "اگر نخ بلندتر شود؟",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "length-caption",
+      "role": "caption",
+      "text": "در نوسان کوچک، دوره بیشتر می‌شود.",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}

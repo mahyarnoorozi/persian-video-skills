@@ -1,0 +1,16 @@
+import fs from 'node:fs';
+import {fileURLToPath} from 'node:url';
+import {resolve,join,relative,isAbsolute} from 'node:path';
+const base=fileURLToPath(new URL('.',import.meta.url));
+const [target,template='motion']=process.argv.slice(2);
+const names=fs.readdirSync(join(base,'templates')).filter(n=>n.endsWith('.json')).map(n=>n.slice(0,-5));
+if(!target||!names.includes(template))throw Error(`node create.mjs <new-directory> [${names.join('|')}]`);
+const dest=resolve(target), rel=relative(base,dest);
+if(!rel||(!rel.startsWith('..')&&!isAbsolute(rel))||fs.existsSync(dest))throw Error('Choose a NEW project directory outside the skill');
+fs.mkdirSync(dest,{recursive:true});
+for(const n of ['package.json','package-lock.json','src','scripts','components','animations','templates','references','index.html','video-qa','DESIGN-SYSTEM.md','WORKFLOW.md','style.json'])fs.cpSync(join(base,n),join(dest,n),{recursive:true,errorOnExist:true,force:false});
+if(fs.existsSync(join(base,'data')))fs.cpSync(join(base,'data'),join(dest,'data'),{recursive:true});
+fs.mkdirSync(join(dest,'public/art'),{recursive:true});
+fs.mkdirSync(join(dest,'qa'));fs.copyFileSync(join(base,'templates',template+'.json'),join(dest,'qa/plan.json'));
+fs.copyFileSync(join(base,template==='hormuz'?'references/hormuz.md':'references/example-notes.md'),join(dest,'qa/record.md'));
+console.log(`${dest}\nTemplate: ${template}. Edit qa/plan.json and qa/record.md. Then npm ci, npm test, npm run scan. Read WORKFLOW.md for review and export.`);

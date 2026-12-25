@@ -1,0 +1,39 @@
+{
+  "language": "fa-IR",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "none",
+  "frames": 1,
+  "beats": [
+    {
+      "id": "drive",
+      "template": "drive",
+      "params": {
+        "turns": 0.35
+      },
+      "focus": [
+        "hero"
+      ],
+      "checks": [],
+      "from": 0,
+      "to": 1
+    }
+  ],
+  "cues": [
+    {
+      "id": "drive-title",
+      "role": "title",
+      "text": "دو چرخ، دو جهت",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "id": "drive-caption",
+      "role": "caption",
+      "text": "چرخ کوچک در جهت مخالف می‌گردد.",
+      "from": 0,
+      "to": 1
+    }
+  ]
+}
