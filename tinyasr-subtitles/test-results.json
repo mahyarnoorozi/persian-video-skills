@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-31",
+  "runtime": "Node.js 24.17.0, FFmpeg, macOS",
+  "unit_tests": {
+    "passed": 9,
+    "failed": 0
+  },
+  "real_engine_tests": {
+    "passed": 6,
+    "failed": 0,
+    "coverage": [
+      "offline Persian file with paragraphs and context",
+      "live streaming partial and committed events",
+      "Persian language detection and silence",
+      "silent audio and invalid PCM",
+      "video without audio",
+      "delayed audio stream on video timeline"
+    ]
+  },
+  "manual_cli_checks": {
+    "persian_audio_words": 152,
+    "persian_video_with_music_words": 154,
+    "persian_language_detection": "fa",
+    "persian_language_confidence": 0.9719542264938354,
+    "english_synthesized_sample_words": 23,
+    "english_expected_key_phrases_recognized": true
+  },
+  "all_languages_tested": false,
+  "microphone_capture_tested": false,
+  "native_and_multithreaded_runtime_tested": false,
+  "human_subtitle_timing_acceptance": false,
+  "privacy": "No source audio, video, transcript text or private path included in repository. Real inference test requires opt-in local ASR_TEST_AUDIO and TINYASR_CACHE.",
+  "runtime_revision": "c2e03f26442ab2e4b9e14c3919a85eede2f86d84",
+  "model_revision": "0b8ad96c026b90e3d47e20fa2b3d7b0c87a68239",
+  "existing_kit_regression_tests": {
+    "kits": 12,
+    "passed": 552,
+    "failed": 0
+  }
+}

@@ -7,3 +7,11 @@ brief.json
 *.log
 .env
 .env.*
+
+# Local ASR assets and private transcription deliverables
+.tinyasr-cache/
+*.tzf.gz
+*.tpar.gz
+*.onnx.gz
+tinylid.bin.gz
+*.partial-*
