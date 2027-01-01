@@ -1,0 +1,5 @@
+{
+  "name": "mano-motion-checks",
+  "private": true,
+  "scripts": { "test": "python3 -B -m unittest discover -s tests -v" }
+}

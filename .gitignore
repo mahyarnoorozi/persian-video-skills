@@ -15,3 +15,8 @@ brief.json
 *.onnx.gz
 tinylid.bin.gz
 *.partial-*
+
+# Python/Canvas generated files
+__pycache__/
+*.pyc
+.venv/
