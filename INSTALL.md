@@ -15,7 +15,7 @@ cd persian-video-skills
 
 مسیر skills را از تنظیمات یا دستورهای همان دستیار مشخص کن؛ مسیر نصب همهٔ دستیارها یکسان نیست. برای مثال، در Codex معمولاً `~/.codex/skills/` و در OpenCode `~/.config/opencode/skills/` است. مسیر سفارشیِ تعیین‌شده توسط کاربر مقدم است. اگر محیط مقصد معلوم نیست، آن را مشخص کن.
 
-این ۱۳ پوشه را به‌صورت کامل و در کنار هم در مسیر skills مقصد کپی کن:
+این ۱۴ پوشه را به‌صورت کامل و در کنار هم در مسیر skills مقصد کپی کن:
 
 ```text
 3d-map-explainer
@@ -30,6 +30,7 @@ roblox_style_3d
 vox_style_explainer
 zackd_films_explainer
 zelva_parallax_story
+mano-motion
 tinyasr-subtitles
 ```
 
@@ -39,7 +40,7 @@ tinyasr-subtitles
 
 ## وابستگی‌ها و اولین اجرا
 
-برای کیت‌های تصویری، Node.js ۲۰ یا جدیدتر، npm و Chrome/Chromium لازم است؛ صحنه‌های سه‌بعدی WebGL2 و خروجی MP4 به FFmpeg و FFprobe نیاز دارند. اگر مرورگر پیدا نشد، CHROME_PATH را به فایل اجرایی آن تنظیم کن.
+برای ۱۲ کیت JavaScript، Node.js ۲۰ یا جدیدتر، npm و Chrome/Chromium لازم است؛ صحنه‌های سه‌بعدی WebGL2 و خروجی MP4 به FFmpeg و FFprobe نیاز دارند. اگر مرورگر پیدا نشد، CHROME_PATH را به فایل اجرایی آن تنظیم کن.
 
 ساخت پروژه از داخل پوشهٔ سبک نصب‌شده انجام می‌شود. برای مثال:
 
@@ -60,3 +61,15 @@ node scripts/setup.mjs --model fa
 ```
 
 مدل در کش کاربر ذخیره می‌شود؛ آن را داخل پوشهٔ اسکیل یا Git کپی نکن. مدل‌های تکمیلی و فرمان استخراج متن در references/workflow.md همین اسکیل توضیح داده شده‌اند. برای ساخت تصویر یا ویدیوی بی‌صدا، اجرای مدل گفتار لازم نیست.
+
+## نصب و اجرای mano-motion
+
+این سبک موتور Python/Canvas دارد و create.mjs ندارد. پوشهٔ کامل mano-motion شامل assets، new.py، build.py و WORKFLOW.md را نصب کن. Python 3.10+، Chrome/Chromium، FFmpeg و FFprobe لازم‌اند. از پوشهٔ mano-motion:
+
+~~~sh
+python3 -m venv /path/to/venv
+/path/to/venv/bin/python -m pip install -r assets/requirements.txt
+python3 -B new.py /path/to/new-episode/motion
+~~~
+
+ادامهٔ ساخت، بازبینی و رندر در [WORKFLOW.md](mano-motion/WORKFLOW.md) است. با فایل‌های پروژهٔ شخصی یا صوت کاربر نصب عمومی نساز. نمونهٔ همراه گفتار ندارد و به مسیر شخصی سازنده وابسته نیست.
