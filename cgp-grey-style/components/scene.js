@@ -10,8 +10,7 @@ export function init({pen,style}){
   oval(0,-196,120,118,'#fff4df',ink,9);path([[-117,-207],[-128,-273],[-76,-318],[35,-336],[116,-289],[113,-210],[65,-274],[-46,-264]],ink);
   for(const k of [-1,1]){oval(k*51,-199,47,44,'white',ink,11);oval(k*51-8,-200+look,9,13,ink)}line([[-4,-198],[4,-198]],ink,9);line([[-29,-125],[19,-128]],ink,8);
  }
- return ({local,guard,mode,e,pulse,params})=>local(()=>{
-  guard('hero',[-474,-410,948,836]);const values=requireSeries(params.values), max=Math.max(...values);
+ return ({local,guard,mode,e,pulse,params})=>local([-474,-410,948,836],({view,framing})=>{guard('hero',[-474,-410,948,836]);const values=requireSeries(params.values), max=Math.max(...values);
   box(-457,-368,914,609,'#f9f8f2',5,ink,9);box(-474,-402,948,43,ink,9);box(-462,230,924,22,ink,4);
   box(-450,-353,900,28,red);line([[-386,145],[108,145]],ink,6);
   const step=462/values.length;values.forEach((v,i)=>{const h=355*v/max*(mode===0?.62+.38*e:1);const x=-376+i*step;

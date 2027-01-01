@@ -92,5 +92,6 @@
       "from": 120,
       "to": 180
     }
-  ]
+  ],
+  "framing": "inset"
 }

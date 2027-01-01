@@ -2,7 +2,7 @@
   "name":"video-style-starter","private":true,"version":"2.1.0","type":"module",
   "engines":{"node":">=20"},
   "scripts":{
-    "test":"node --test video-qa/checks.test.mjs scripts/kit.test.mjs",
+    "test":"node --test video-qa/checks.test.mjs scripts/kit.test.mjs scripts/framing.test.mjs",
     "build":"vite build",
     "dev":"vite --host 127.0.0.1",
     "scan":"node scripts/scan.mjs",

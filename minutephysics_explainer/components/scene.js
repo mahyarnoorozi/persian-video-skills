@@ -8,8 +8,7 @@ export function init({pen,style}){
    at(0,0,-angle,()=>{scratch(0,0,0,length);oval(0,length,53,54,col,ink,8);oval(-16,length-20,14,8,'#ffffffaa',null,0,-.5)});
    oval(0,0,13,13,'#fff',ink,6);
  })}
- return ({local,guard,mode,u,params})=>local(()=>{
-  guard('hero',[-479,-390,958,793]);const a=(params.angle??.48)*Math.cos(u*Math.PI*2);
+ return ({local,guard,mode,u,params})=>local([-479,-390,958,793],({view,framing})=>{guard('hero',[-479,-390,958,793]);const a=(params.angle??.48)*Math.cos(u*Math.PI*2);
   const w=mode===2?421:337;box(-w,-302,w*2,34,'#e9bb67',7,ink,7);
   for(let i=-w+10;i<w;i+=36)scratch(i,-309,i+21,-338,3);
   if(mode===2){bob(-232,a,328,blue);bob(210,(params.angle??.32)*Math.cos(u*Math.PI*2*Math.sqrt(328/521)),521,orange)}

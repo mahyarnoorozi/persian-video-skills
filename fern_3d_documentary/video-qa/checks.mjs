@@ -74,6 +74,10 @@ function crosses([a,b],[c,d],[x,y,w,h],pad) {
 export function checkFrame({plan,z},i,row) {
   const {width,height,cues,beats,language}=plan, beat=beats.find(b=>active(b,i));
   ok(beat && row.frame===i && row.width===width && row.height===height,`Wrong frame or capture resolution at ${i}`);
+  if(plan.framing==='fullbleed') {
+    ok(JSON.stringify(row.renderViewport)===JSON.stringify([0,0,width,height]),'Full-bleed renderer does not cover the output canvas');
+    if(row.cameraAspect!==undefined)ok(Math.abs(row.cameraAspect-width/height)<1e-9,'Camera aspect differs from output');
+  }
   const expected=cues.filter(c=>active(c,i)), {items,protectedAreas}=row;
   ok(Array.isArray(items)&&unique(items.map(e=>e.id))&&expected.length===items.length,'Missing, duplicate or undeclared text');
   ok(Array.isArray(protectedAreas)&&unique(protectedAreas.map(e=>e.id))&&beat.focus.every(id=>protectedAreas.some(e=>e.id===id)),`Missing protected detail: ${beat.id}`);

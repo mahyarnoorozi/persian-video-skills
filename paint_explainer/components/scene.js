@@ -10,12 +10,11 @@ export function init({pen,style}){
    line([[-4,-32],[-23,6],[8,6]],ink,5);
    if(startled)oval(0,59,31,26+open,ink);else line([[-50,50],[-8,66],[57,46]],ink,8);
  }
- return ({local,guard,mode,e,pulse,params})=>local(()=>{
-  guard('hero',[-483,-409,966,825]);box(-480,-404,960,810,'#334875',0,ink,9);
+ return ({local,guard,mode,e,pulse,params})=>local([-440,-285,880,655],({view,framing})=>{guard('hero',framing==='inset'?[-483,-409,966,825]:[-440,-285,880,655]);const full=framing==='fullbleed';box(...(full?view:[-480,-404,960,810]),'#334875',0,full?null:ink,9);
   const r=seed(37);for(let i=0;i<55;i++)oval(-455+r()*910,-383+r()*358,3,3,'#fdf2cc');
   oval(315,-269,78,78,'#ffed9c',ink,7);
-  for(let i=0;i<8;i++){const x=i*120-480;box(x,64,120,243,'#777e97',0,ink,6);box(x,16,60,48,'#777e97',0,ink,6)}
-  box(-480,276,960,130,'#986c41',0,ink,8);
+  for(let i=0;i<(framing==='fullbleed'?Math.ceil(view[2]/120)+2:8);i++){const x=i*120+(framing==='fullbleed'?Math.floor(view[0]/120)*120:-480);box(x,64,120,243,'#777e97',0,ink,6);box(x,16,60,48,'#777e97',0,ink,6)}
+  box(...(framing==='fullbleed'?[view[0],276,view[2],Math.max(130,view[1]+view[3]-276)]:[-480,276,960,130]),'#986c41',0,framing==='fullbleed'?null:ink,8);
   at(138,35,-.035+e*.05,()=>actor(mode>0,13*pulse),1.04);
   at(-272,mode===0?100:183-140*e,-.18+pulse*.3,()=>{
    box(-91,-24,182,209,params.bucket??'#986136',6,ink,10);for(const y of [8,137])box(-94,y,188,24,'#a2a6a6',0,ink,7);

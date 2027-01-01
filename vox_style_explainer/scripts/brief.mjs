@@ -1,5 +1,6 @@
 import {createInterface} from 'node:readline';
 import {isDeepStrictEqual} from 'node:util';
+import {framingFor} from '../components/framing.js';
 import {zones} from '../video-qa/layout.mjs';
 
 const digits=s=>String(s).trim().replace(/[۰-۹٠-٩]/g,c=>String(c.charCodeAt(0)&15)).replace(/٫/g,'.');
@@ -39,7 +40,8 @@ export function normalize(raw,video){
   const width=positive(raw.width,'width'),height=positive(raw.height,'height');
   requireValue(Number.isSafeInteger(width)&&Number.isSafeInteger(height),'Use integer dimensions');
   zones(width,height);
-  const result={topic,width,height,language,platform:text(raw.platform??'general','platform'),notes:String(raw.notes??'').trim()};
+  const framing=framingFor(raw);
+  const result={topic,width,height,language,framing,platform:text(raw.platform??'general','platform'),notes:String(raw.notes??'').trim()};
   if(!video){
     requireValue(raw.seconds==null && (raw.audio??'silent')==='silent' && raw.captions!==true,'Still images cannot have runtime, speech or subtitles');
     return result;
@@ -99,7 +101,7 @@ export async function ask(video,input=process.stdin,output=process.stdout){
 export function projectPlan(template,b){
   const plan=structuredClone(template);
   const {width,height,language}=b;
-  Object.assign(plan,{width,height,language});
+  Object.assign(plan,{width,height,language,framing:b.framing??'fullbleed'});
   const video=template.frames>1;
   if(video){
     plan.fps=b.fps;plan.frames=Math.round(b.seconds*b.fps);
@@ -123,6 +125,7 @@ export function checkBrief(record,plan,template){
   }
   requireValue(record.mode==='project','Missing project brief');
   const video=template.frames>1,b=normalize(record,video);
+  requireValue((plan.framing??'fullbleed')===b.framing,'Brief mismatch: framing');
   for(const key of ['width','height','language'])requireValue(plan[key]===b[key],`Brief mismatch: ${key}`);
   if(!video){
     requireValue(plan.frames===1&&plan.voice==='none'&&!plan.mix,'Brief mismatch: still image');
