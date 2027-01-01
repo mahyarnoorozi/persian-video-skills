@@ -101,3 +101,17 @@ test('CLI missing input and missing assets fail without creating output', async 
     await assert.rejects(fs.access(output));
   } finally { await fs.rm(directory, {recursive: true, force: true}); }
 });
+
+test('ASR captions preserve full-bleed briefs and geometry for all twelve kits',async()=>{
+ let checked=0;
+ for(const directory of await fs.readdir(root)){
+  let template;try{template=JSON.parse(await fs.readFile(path.join(root,directory,'templates/motion.json'),'utf8'));}catch{continue;}
+  const {normalize,projectPlan,checkBrief}=await import(new URL('../../'+directory+'/scripts/brief.mjs',import.meta.url));
+  const {prepare}=await import(new URL('../../'+directory+'/video-qa/checks.mjs',import.meta.url));
+  const brief=normalize({topic:'آزمون اتصال زیرنویس',width:1920,height:1080,seconds:6,fps:30,language:'fa-IR',audio:'provided',captions:true},true);
+  const plan=projectPlan(template,brief),before=structuredClone(plan),next=proposePlan(plan,data(),{narration:'public/voice.wav'});
+  assert.equal(next.framing,'fullbleed');assert.deepEqual(next.beats,before.beats);assert.deepEqual(plan,before);
+  checkBrief({...brief,mode:'project'},next,template);prepare(next,words);checked++;
+ }
+ assert.equal(checked,12);
+});

@@ -16,7 +16,7 @@ export function init({pen,style,W,H}){
   c.restore();
  }
  return p=>{const {local,guard,mode,params}=p;
-  local(()=>{guard('hero',[-497,-433,994,866]);at(0,0,-.026,()=>{
+  local([-497,-433,994,866],({view,framing})=>{guard('hero',[-497,-433,994,866]);at(0,0,-.026,()=>{
    if(mode===0)map(p);else {
     tornPaper(c,-473,-363,946,725,17,'#fffaf0');
     if(mode===1){const vals=requireSeries(params.values),step=772/vals.length;line([[-412,263],[401,263]],ink,5);

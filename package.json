@@ -1,0 +1,10 @@
+{
+  "name": "persian-video-skills-checks",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/test-all.mjs",
+    "test:render": "node scripts/test-render.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

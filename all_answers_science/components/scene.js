@@ -15,7 +15,7 @@ export function init({W,H,pen,style}){
  return ({local,guard,mode,e,pulse,params})=>{
   grid(W,H,60,'#78a8f015');grid(W,H,240,'#78a8f022');
   const pick=params.pick??0;if(![0,1,2].includes(pick))throw Error('pick: 0..2');
-  local(()=>{guard('hero',[-460,-400,920,815]);for(let i=0;i<3;i++)door((i-1)*322,i===pick?1:i===(pick+1)%3&&mode>0?2:mode===2?3:0,e);
+  local([-460,-400,920,815],({view,framing})=>{guard('hero',[-460,-400,920,815]);for(let i=0;i<3;i++)door((i-1)*322,i===pick?1:i===(pick+1)%3&&mode>0?2:mode===2?3:0,e);
    if(mode===0)for(let i=0;i<3;i++)oval((i-1)*322,329,14+4*pulse,14+4*pulse,i===pick?gold:white);
    else {const u=(pick-1)*322,v=(((pick+2)%3)-1)*322;line([[u,270],[u,354],[v,354]],mint,6,[9,14]);arrow(v,355,v,280-pulse*15,mint,7)}
   })

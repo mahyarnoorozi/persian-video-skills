@@ -1,8 +1,10 @@
+import {framingFor} from './framing.js';
 import {fitFa,drawFa,chooseSlot,contains,zoneFor} from '../video-qa/layout.mjs';
 import {paint} from './draw.js';
 export function typography(c,z,style,plan){
  const {box,line,path}=paint(c),k=z.scale, [left,y,width,h]=z.safe;
- const wide=width/h>=1.45, gutter=2*z.gap;
+ const full=framingFor(plan,style)==='fullbleed';
+ const wide=!full&&width/h>=1.45, gutter=2*z.gap;
  const dir=/^fa(?:-|$)/i.test(plan.language)?'rtl':plan.direction??(/^(ar|ur|ps)(?:-|$)/i.test(plan.language)?'rtl':'ltr');
  if(!['rtl','ltr'].includes(dir))throw Error('Set direction to rtl or ltr');
  document.documentElement.lang=plan.language;document.documentElement.dir=dir;
@@ -24,7 +26,7 @@ export function typography(c,z,style,plan){
   const aux=cues.filter(q=>q!==a&&q!==b);
   const top=a?layouts.get(a.id).box:y;
   const y0=(a?top[1]+top[3]:y)+pad+z.gap;
-  const y1=b?z.caption[1]-pad-z.gap:y+h-pad;
+  const y1=b?(full?layouts.get(b.id).box[1]-z.gap:z.caption[1]-pad-z.gap):y+h-pad;
   const foot=aux.reduce((s,q)=>s+layouts.get(q.id).box[3]+2*z.gap,0);
   const stage=[x,y0,w,y1-y0-foot];
   if(stage[3]<180*k)throw Error('Split the beat: insufficient visual space');
@@ -37,7 +39,7 @@ export function typography(c,z,style,plan){
   let at=wide?y+(h-groupHeight)/2:stage[1]+stage[3]+z.gap;
   for(const cue of cues){
    const f=layouts.get(cue.id),[u,v,a,b]=f.box;
-   let fg=style.fg,stroke=style.stroke??style.bg,footprint=f.box;
+   let fg=full&&['title','metric'].includes(cue.role)?'#243337':style.fg,stroke=style.stroke??style.bg,footprint=f.box;
    c.save();
    if(['title','metric'].includes(cue.role)){
     if(style.banner){footprint=[x,v-8*k,w,b+16*k];box(...footprint,style.banner,3*k);fg=style.heading??'#fff'}
